@@ -78,7 +78,7 @@ $$
 h_2 = h_1 + \frac{h_{2s} - h_1}{\eta_c} = 366.52 + \frac{388.59 - 366.52}{0.75} = 366.52 + 29.42 = \mathbf{395.94\ kJ/kg}
 $$
 
-Since $$h_2 = 395.94 > h_g = 391.98\ \mathrm{kJ/kg}$$, the *actual* state 2 is **superheated**. Interpolating in the superheated table using the p = 13 bar block ($$T_\text{sat} = 49.93\,^\circ\mathrm{C}$$), the closest tabulated pressure to 13.023 bar (0.2% difference):
+Since $$h_2 = 395.94 > h_g = 391.98\ \mathrm{kJ/kg}$$, the *actual* state 2 is superheated. Interpolating in the superheated table using the p = 13 bar block ($$T_\text{sat} = 49.93\,^\circ\mathrm{C}$$), the closest tabulated pressure to 13.023 bar (0.2% difference):
 
 | T (°C) | h (kJ/kg) | s (kJ/(kg·K)) |
 |:---:|:---:|:---:|
