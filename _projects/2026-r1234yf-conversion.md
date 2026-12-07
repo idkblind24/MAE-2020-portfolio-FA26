@@ -17,8 +17,6 @@ imagealt: "Vapor-compression refrigeration cycle with states 1 to 4"
 
 **Suphia Zhang (sz744)** · 12/7/2026
 
-Saturated R-1234yf values are from the supplied saturated temperature table (rows at exactly 5°C and 50°C, so no interpolation needed). Superheated values are from the supplied Chemours Opteon YF superheated vapor table.
-
 **Given:** $$\dot{Q}_e = 6.50$$ kW, $$T_e = 5^\circ$$C, $$T_c = 50^\circ$$C, $$\eta_c = 0.75$$, zero superheat, zero subcooling, $$h_4 = h_3$$
 
 ## Part A
