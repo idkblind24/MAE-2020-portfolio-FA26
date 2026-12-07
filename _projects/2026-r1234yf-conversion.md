@@ -136,9 +136,20 @@ so the compressor needs about 14.6% more displacement.
 These changes are small, so the hoses, seals, and pressure ratings are not the main concern.
 
 **8) Why the compressor and expansion valve must change:**
-- **Compressor:** it has to move about 15% more inlet volume and about 34% more mass, and it uses about 11% more power. So it needs a larger displacement (or a higher speed), and the drive and clutch should be checked.
-- **Expansion valve:** the pressure drop across the valve is 9.563 bar for R-134a (13.189 − 3.626) vs 9.292 bar for R-1234yf (13.023 − 3.731). The valve has to pass 33.7% more mass flow across a slightly smaller pressure drop, and the refrigerant leaving it is wetter ($$x_4 = 0.396$$ vs $$0.329$$). A valve sized for R-134a will not meter R-1234yf correctly, so its opening and setting have to be changed.
-- **Wet compression:** for R-1234yf, isentropic compression from saturated vapor ends inside the dome ($$x_{2s} = 0.972$$). With the real 75% efficiency the outlet is still superheated (53.1°C), but only by about 3°C, so in a real system a little suction superheat is usually added to protect the compressor.
-- **Overall:** even though the cooling capacity and saturation temperatures stay the same, R-1234yf has a different latent heat, vapor density, and entropy behavior. This changes the mass flow, volume flow, and work needed, so the compressor and expansion valve have to be resized for the new refrigerant.
+
+**Compressor:** changing the refrigerant may require changes to the compressor because it has to move about 15% more inlet volume and about 34% more mass, and it uses about 11% more power. Therefore, it would need a larger displacement, and the drive and clutch would need to be checked.
+
+**Expansion valve:** the pressure drop across the valve is different: R-134a: $$13.189 - 3.626 = 9.563$$ bar; R-1234yf: $$13.023 - 3.731 = 9.292$$ bar. The valve has to pass more mass flow (33.7% more) across a smaller pressure drop, and the refrigerant leaving it is wetter ($$x_4 = 0.396$$ vs $$0.329$$). A valve sized for R-134a would not let the right amount of R-1234yf through, so its opening size and setting have to be changed.
+
+**Overall:** even though the cooling capacity and saturation temperatures stay the same, R-1234yf has different properties:
+- Heat absorbed per kg: $$q_e = 96.67$$ kJ/kg vs $$129.20$$ kJ/kg for R-134a (−25.2%)
+- Vapor density at the compressor inlet, $$\rho_1 = 1/v_1$$: R-1234yf $$\rho_1 = \frac{1}{0.048235} = 20.73\ \text{kg/m}^3$$; R-134a $$\rho_1 = \frac{1}{0.05625} = 17.78\ \text{kg/m}^3$$ (+16.6% denser)
+- Entropy: R-134a's isentropic outlet is superheated, but R-1234yf's ends inside the dome ($$s_1 = 1.5987 < s_g = 1.6092$$, $$x_{2s} = 0.972$$)
+
+This changes the mass flow, volume flow, and work needed, so the compressor and expansion valve have to be resized for the new refrigerant, as shown by:
+- Mass flow rate: +33.7%
+- Inlet volumetric flow rate: +14.6% (displacement ratio = 1.146)
+- Compressor power: +10.6%
+- Work per kg: 29.43 vs 35.56 kJ/kg (−17.2%)
 
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
