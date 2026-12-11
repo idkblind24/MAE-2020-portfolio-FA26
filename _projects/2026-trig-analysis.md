@@ -3,7 +3,7 @@ layout: project
 title: Pedestrian Truss Bridge Design
 description: ENGRD 2020 Portfolio Problem, Fall 2026
 technologies: [Statics, Truss Analysis, Unit-Load Method]
-image: /assets/images/KEEP-THE-EXAMPLE'S-IMAGE-PATH-FOR-NOW.jpg
+image: /assets/images/truss-bridge.jpg
 imagealt: Truss bridge sketch
 ---
 
