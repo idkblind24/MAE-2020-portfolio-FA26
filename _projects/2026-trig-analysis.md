@@ -33,6 +33,16 @@ In this project, I am hired to develop a suitable truss design for a bridge that
 4. Midspan deflection of 25 mm or less
 5. Minimum total weight
 
-## AI Use Disclosure
-
-(   )
+## Assumptions 
+| Assumption | Applies? | Reasoning |
+| --- | --- | --- |
+| Static | Yes | Bridge stands still; slow walking means no acceleration |
+| Rigid (for reactions) | Yes | Deformations are millimeters on a 12 m span |
+| Pin joints | Yes | Assignment specifies idealized pin joints |
+| Two-force members | Yes | Pins at both ends, forces only at pins, so only push or pull |
+| Loads only at joints | Yes | A load mid-member would cause bending |
+| Planar (2D) | Yes | Specs table: "Structural configuration: Planar, pin-jointed truss" |
+| Linear elastic | Yes | Linear elastic is a safe assumption because the FOS of 2 means every member's stress stays at or below half of its yield stress, so the material never yields (deforms inelastically). |
+| Symmetric load split | Yes | Loading bullet: load is "transferred symmetrically to the two longitudinal trusses" |
+| Members carry bending | No | Contradicts pin joints: pins mean pull or push, never bend |
+| Loads at middle of members | No | Would cause bending, which a truss member cannot carry |
