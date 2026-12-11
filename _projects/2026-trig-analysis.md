@@ -101,6 +101,18 @@ Solved by method of joints on the left half (A to D). The right half mirrors it:
 
 ## Design Iterations
 
+1. I first considered X-bracing in every panel, but rejected it because it is statically indeterminate (m + r > 2j), so it can't be solved with statics alone.
+2. I tried adding vertical end posts, but removed them because they didn't carry any force. By the zero-force member rule, they would only add weight.
+3. For the tension tubes, I chose 25 mm instead of 24 mm because 24 mm would sit right at FOS = 2, while 25 mm gives a FOS a little above 2, leaving margin for self-weight.
+4. The compression tube started at 66 mm, but after adding self-weight, member AB failed the buckling check (I = 206,088 mm⁴ < 209,413 mm⁴ required). Both 67 mm and 68 mm passed, so I picked 67 mm, the lighter one.
+
 ## Recommendations
 
+## Recommendations
+
+My design was controlled by strength, not stiffness. Yield controlled the tension tubes (lowest FOS = 2.045 in member CE), and buckling controlled the compression tubes (member AB needed I ≥ 209,413 mm⁴). Deflection was only 9.12 mm out of the 25 mm allowed, so stiffness was never the limiting factor.
+
+A real bridge design would also need to check weather loads such as wind, rain, and snow, as well as the effect of people walking, running, or jumping on the bridge, since those loads are not static.
+
 ## AI Disclosure
+I had done this on a doc and on paper and had Claude convert it into a markdown. 
