@@ -33,9 +33,10 @@ In this project, I am hired to develop a suitable truss design for a bridge that
 4. Midspan deflection of 25 mm or less
 5. Minimum total weight
 
-## Assumptions 
+## Assumptions
+
 | Assumption | Applies? | Reasoning |
-| --- | --- | --- |
+|---|---|---|
 | Static | Yes | Bridge stands still; slow walking means no acceleration |
 | Rigid (for reactions) | Yes | Deformations are millimeters on a 12 m span |
 | Pin joints | Yes | Assignment specifies idealized pin joints |
